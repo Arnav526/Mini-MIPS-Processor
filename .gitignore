@@ -1,0 +1,18 @@
+# Vivado/Xilinx automation files
+.Xil/
+*.log
+*.jou
+*.str
+*.os
+*.bxml
+*.gen/
+*.runs/
+*.srcs/
+*.ip_user_files/
+*.cache/
+*.hw/
+*.sim/
+hs_err_*.log
+
+# OS Specific junk
+.DS_Store
